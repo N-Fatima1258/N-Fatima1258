@@ -6,7 +6,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## About Me
+### About Me
 
 - Computer Science graduate with a **3.95/4.00 CGPA**.
 - Interested in **Artificial Intelligence, Machine Learning, and Deep Learning**.
@@ -16,7 +16,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## Tech Stack
+### Tech Stack
 
 **Programming Languages**
 
@@ -71,7 +71,7 @@
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## Research Interests
+### Research Interests
 
 <p>
 <img src="https://img.shields.io/badge/Artificial_Intelligence_%26_Machine_Learning-1B2A23?style=flat-square&logoColor=8FD1AE"/>
@@ -84,9 +84,9 @@
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## Featured Projects
+### Featured Projects
 
-### LeafGuard
+#### LeafGuard
 **An AI-Powered Crop Disease Detection System**
 
 A deep learning-based application designed to support farmers through image-based crop disease identification.
@@ -103,7 +103,7 @@ A deep learning-based application designed to support farmers through image-base
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## Education
+### Education
 
 **Bachelor of Science in Computer Science**
 
@@ -113,7 +113,7 @@ A deep learning-based application designed to support farmers through image-base
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## Let's Connect
+### Let's Connect
 
 I'm interested in connecting with **researchers, academics, and engineering professionals** working in Artificial Intelligence, Machine Learning, and intelligent software systems.
 
