@@ -86,6 +86,27 @@
 
 ### Featured Projects
 
+#### Continual Learning under Memory Constraints
+
+**An Experimental Study of Catastrophic Forgetting and Memory–Accuracy Trade-offs**
+
+A research project investigating how neural networks can retain previously learned knowledge while learning new tasks under limited memory constraints.
+
+- Conducted 144 runs (48 hyperparameter validation trials and 96 main experiments) to compare four continual learning strategies across MLP and CNN architectures on Split MNIST and Split Fashion-MNIST.
+- Improved final average accuracy from 19.83% to 95.66% on Split MNIST using Experience Replay, reducing average forgetting from 99.91 to 4.93 percentage points.
+- Evaluated memory–accuracy trade-offs and deployed an interactive Streamlit dashboard for 32 trained model configurations.
+
+**Technologies:** Python · PyTorch · NumPy · pandas · Matplotlib · Streamlit
+
+<a href="https://continual-learning-lab-noor.streamlit.app/">
+  <img src="https://img.shields.io/badge/Explore_Dashboard-E39A68?style=for-the-badge&logo=streamlit&logoColor=0D100F" alt="Explore Dashboard"/>
+</a>
+<a href="https://github.com/N-Fatima1258/continual-learning-under-memory-constraints">
+  <img src="https://img.shields.io/badge/View_on_GitHub-1B2A23?style=for-the-badge&logo=github&logoColor=8FD1AE" alt="View on GitHub"/>
+</a>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
 #### LeafGuard
 **An AI-Powered Crop Disease Detection System**
 
