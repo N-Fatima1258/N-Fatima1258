@@ -74,12 +74,12 @@
 ### Research Interests
 
 <p>
-<img src="https://img.shields.io/badge/Artificial_Intelligence_%26_Machine_Learning-1B2A23?style=flat-square&logoColor=8FD1AE"/>
-<img src="https://img.shields.io/badge/Deep_Learning_%26_Neural_Networks-1B2A23?style=flat-square"/>
-<img src="https://img.shields.io/badge/Computer_Vision_%26_Image_Classification-1B2A23?style=flat-square"/>
-<img src="https://img.shields.io/badge/Applied_AI_%26_Intelligent_Systems-1B2A23?style=flat-square"/>
-<img src="https://img.shields.io/badge/AI_for_Agriculture_%26_Environment-1B2A23?style=flat-square"/>
-<img src="https://img.shields.io/badge/Natural_Language_Processing-1B2A23?style=flat-square"/>
+<img src="https://img.shields.io/badge/Applied_AI-1B2A23?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI_for_Healthcare-1B2A23?style=flat-square"/>
+<img src="https://img.shields.io/badge/Explainable_AI_(XAI)-1B2A23?style=flat-square"/>
+<img src="https://img.shields.io/badge/Continual_Learning-1B2A23?style=flat-square"/>
+<img src="https://img.shields.io/badge/Computer_Vision-1B2A23?style=flat-square"/>
+<img src="https://img.shields.io/badge/Uncertainty_Estimation-1B2A23?style=flat-square"/>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
