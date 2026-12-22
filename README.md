@@ -139,11 +139,13 @@ A deep learning-based application designed to support farmers through image-base
 I'm interested in connecting with **researchers, academics, and engineering professionals** working in Artificial Intelligence, Machine Learning, and intelligent software systems.
 
 I'm open to research collaborations, academic opportunities, and meaningful engineering projects where I can contribute, learn, and grow.
-
 <div align="center">
 
 <a href="https://www.linkedin.com/in/noor-fatima-b0186b301/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-8FD1AE?style=for-the-badge&logo=linkedin&logoColor=0D100F"/>
+</a>
+<a href="https://thenoorfatima.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit-E39A68?style=for-the-badge&logo=vercel&logoColor=0D100F"/>
 </a>
 <a href="https://github.com/N-Fatima1258">
 <img src="https://img.shields.io/badge/GitHub-Profile-282F2C?style=for-the-badge&logo=github&logoColor=ECE8DF"/>
